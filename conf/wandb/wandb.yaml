@@ -1,7 +1,0 @@
-# @package _global_
-wandb:
-  _target_: lightning.pytorch.loggers.WandbLogger
-  project: primal-dual
-  name: primal-dual
-  log_model: all
-
